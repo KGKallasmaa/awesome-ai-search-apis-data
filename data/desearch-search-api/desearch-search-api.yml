@@ -1,7 +1,7 @@
 name: "Desearch Search API"
 description: "Desearch Search API is a web search API for AI agents. It returns ranked pages with the passage that best matches the query, plus an optional short answer with numbered citations, over REST or a remote MCP server. Pricing is pay as you go at $0.30 per 1,000 results."
 source_url: "https://desearch.ai/search-api"
-category: "Search APIs for LLMs"
+category: "Search APIs For LLMs"
 tags:
   - "api"
   - "ai-powered"
